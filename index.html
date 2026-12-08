@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Md. Jasim Mia</title>
+<meta name="description" content="Md. Jasim Mia, Public Administration (Honours) student at Begum Rokeya University, working on community development, climate resilience and graphic design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap">
+<script>
+document.documentElement.classList.add("js");
+try{var t=localStorage.getItem("jm-theme");if(["light","maroon","ocean","forest","dark"].indexOf(t)>-1)document.documentElement.setAttribute("data-theme",t)}catch(e){}
+</script>
+<style>
+:root{--hd:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--bd:"Instrument Sans","Segoe UI",system-ui,sans-serif;--acc:#F2B544;--on-acc:#3a2600;--ease:cubic-bezier(.2,.8,.2,1)}
+:root,:root[data-theme="light"]{--bg:#F4F7FA;--card:#fff;--ink:#14202C;--muted:#566474;--line:#DCE4EC;--hero:#D9E7F8;--hero2:#EEF4FB;--hero-ink:#14202C;--hero-soft:rgba(255,255,255,.75);--hero-line:#BFD0E4;--num:#1F5FBF;--pri:#1F5FBF;--chip:#E6EFFB;--on-btn:#123B7A;--ph-bg:#c9daf0;--blob1:#8fb6ee;--blob2:#F2B544}
+:root[data-theme="maroon"]{--bg:#FBF4F5;--card:#fff;--ink:#2A1520;--muted:#6B5560;--line:#EBD9DD;--hero:#7A1B3E;--hero2:#4A1226;--hero-ink:#FFE9EE;--hero-soft:rgba(255,255,255,.14);--hero-line:rgba(255,255,255,.35);--num:#F2B544;--pri:#B8264F;--chip:#F7E3E8;--on-btn:#7A1233;--ph-bg:#7a2a48;--blob1:#d2476f;--blob2:#F2B544}
+:root[data-theme="ocean"]{--bg:#F2F8FC;--card:#fff;--ink:#10202D;--muted:#50677A;--line:#D3E3EE;--hero:#0F5F8E;--hero2:#08324C;--hero-ink:#E8F4FB;--hero-soft:rgba(255,255,255,.14);--hero-line:rgba(255,255,255,.35);--num:#F2B544;--pri:#0F6CA8;--chip:#DCEEF9;--on-btn:#0B3C5D;--ph-bg:#1d5a82;--blob1:#2fa0dc;--blob2:#F2B544}
+:root[data-theme="forest"]{--bg:#F3F8F4;--card:#fff;--ink:#13241B;--muted:#526A5B;--line:#D3E2D8;--hero:#2B6A49;--hero2:#163A29;--hero-ink:#EAF5EE;--hero-soft:rgba(255,255,255,.14);--hero-line:rgba(255,255,255,.35);--num:#F2B544;--pri:#2F7A4B;--chip:#E1EFE5;--on-btn:#1F4D36;--ph-bg:#2f6a4c;--blob1:#4fb27a;--blob2:#F2B544}
+:root[data-theme="dark"]{--bg:#0F141B;--card:#17202B;--ink:#E8EEF5;--muted:#9AA9BA;--line:#263341;--hero:#16212E;--hero2:#0A0E13;--hero-ink:#E8EEF5;--hero-soft:rgba(255,255,255,.08);--hero-line:rgba(255,255,255,.22);--num:#F2B544;--pri:#6EA8FF;--chip:#1E2A38;--on-btn:#0A2A5C;--ph-bg:#243247;--blob1:#3b6fc4;--blob2:#c98a1f;color-scheme:dark}
+
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.65 var(--bd);padding-inline:env(safe-area-inset-left) env(safe-area-inset-right);overflow-x:hidden}
+a{color:var(--pri)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:10px}
+strong{font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:20px}
+.tx *{transition:background-color .4s,color .4s,border-color .4s!important}
+
+#bar{position:fixed;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--acc),var(--pri));transform:scaleX(0);transform-origin:0 50%;z-index:30}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(165deg,var(--hero),var(--hero2));color:var(--hero-ink);padding:clamp(44px,8vw,88px) 0 clamp(90px,12vw,130px)}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;pointer-events:none;will-change:transform}
+.b1{width:380px;height:380px;background:var(--blob1);left:-120px;top:-100px;animation:drift1 16s ease-in-out infinite alternate}
+.b2{width:320px;height:320px;background:var(--blob2);right:-80px;top:10%;opacity:.3;animation:drift2 19s ease-in-out infinite alternate}
+.b3{width:260px;height:260px;background:var(--blob1);right:30%;bottom:-120px;opacity:.28;animation:drift1 22s ease-in-out infinite alternate-reverse}
+@keyframes drift1{to{transform:translate(90px,60px) scale(1.15)}}
+@keyframes drift2{to{transform:translate(-80px,70px) scale(.9)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px 64px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--hero-soft);border:1px solid var(--hero-line);padding:7px 16px;border-radius:999px;font-size:.9rem;font-weight:600;margin-bottom:24px}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#3fcf72;animation:ping 2.4s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(63,207,114,.6)}70%,100%{box-shadow:0 0 0 9px rgba(63,207,114,0)}}
+h1{font:800 clamp(2.9rem,9vw,5.8rem)/.98 var(--hd);letter-spacing:-.035em}
+h1 .shine{background:linear-gradient(100deg,var(--hero-ink) 40%,var(--acc) 50%,var(--hero-ink) 60%);background-size:250% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s ease-in-out 1.2s infinite}
+@keyframes shine{0%{background-position:100% 0}45%,100%{background-position:-50% 0}}
+.role{margin:20px 0 6px;font-size:1.15rem;max-width:50ch;opacity:.95}
+.type{font:700 1.35rem/1.4 var(--hd);min-height:1.9em;color:var(--num)}
+.caret{display:inline-block;width:2px;height:1.1em;background:currentColor;margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.facts{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin-top:14px}
+.facts li{background:var(--hero-soft);border:1.5px solid var(--hero-line);border-radius:16px;padding:12px 20px;min-width:128px}
+.facts b{display:block;font:800 2.1rem/1 var(--hd);color:var(--num)}
+.facts span{font-size:.86rem;opacity:.92;display:block;margin-top:4px;max-width:15ch;line-height:1.3}
+.ph-wrap{position:relative;width:260px;height:260px;display:grid;place-items:center}
+.ring{position:absolute;inset:-14px;border-radius:50%;border:2px dashed var(--acc);opacity:.7;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ph{position:relative;width:240px;height:240px;border-radius:50%;border:6px solid var(--acc);overflow:hidden;background:var(--ph-bg);box-shadow:0 14px 36px rgba(0,0,0,.25)}
+.ph .ini{position:absolute;inset:0;display:grid;place-items:center;font:800 4.4rem/1 var(--hd);color:rgba(255,255,255,.9)}
+:root[data-theme="light"] .ph .ini,:root:not([data-theme]) .ph .ini{color:#1F5FBF}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%;display:block}
+.ph img:not([src]){display:none}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:70px}
+.wave path{fill:var(--bg)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-weight:600;padding:8px 16px;border-radius:999px;transition:background .25s,color .25s}
+.nav a:hover{background:var(--chip);color:var(--ink)}
+.nav a.on{background:var(--pri);color:#fff}
+
+main{padding-block:48px 56px}
+section{margin-bottom:64px;scroll-margin-top:70px}
+h2{font:750 clamp(1.8rem,4.5vw,2.4rem)/1.15 var(--hd);letter-spacing:-.02em;margin-bottom:26px}
+h2::after{content:"";display:block;width:64px;height:6px;border-radius:3px;background:var(--acc);margin-top:12px;transform-origin:0 50%}
+.js h2.rv::after{transform:scaleX(0);transition:transform .8s var(--ease) .25s}
+.js h2.rv.in::after{transform:scaleX(1)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+h3{font:700 1.15rem/1.3 var(--hd);letter-spacing:-.01em}
+
+/* scroll reveal (uses translate so it never fights with hover tilt) */
+.js .rv{opacity:0;translate:0 28px;transition:opacity .7s var(--ease),translate .7s var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;translate:0 0}
+.tilt{transition:transform .25s ease-out,box-shadow .25s,border-color .25s;will-change:transform}
+.tilt.on{box-shadow:0 14px 30px rgba(0,0,0,.14)}
+
+/* about */
+.lead{font-size:1.22rem;max-width:62ch;line-height:1.7}
+.focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:24px;list-style:none;padding:0}
+.focus li{position:relative;background:var(--chip);border-radius:16px;padding:16px 18px 16px 22px;font:700 1.02rem/1.3 var(--hd);overflow:hidden}
+.focus li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--acc);transition:width .3s var(--ease)}
+.focus li:nth-child(even)::before{background:var(--pri)}
+.focus li:hover::before{width:100%;opacity:.14}
+.focus small{display:block;font:400 .88rem/1.4 var(--bd);color:var(--muted);margin-top:4px}
+
+/* timeline */
+.tl{position:relative;list-style:none;padding:0 0 0 34px;--p:0}
+.tl::before,.tl::after{content:"";position:absolute;left:9px;top:8px;width:4px;border-radius:2px}
+.tl::before{bottom:8px;background:var(--line)}
+.tl::after{height:calc((100% - 16px)*var(--p));background:linear-gradient(var(--acc),var(--pri))}
+.tl-head{font:700 1.08rem var(--hd);color:var(--muted);margin:30px 0 14px}
+.tl-head:first-child{margin-top:0}
+.tl-item{position:relative;margin-bottom:16px}
+.tl-item::before{content:"";position:absolute;left:-34px;top:26px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--line);transition:border-color .5s,background .5s,transform .5s var(--ease)}
+.tl-item.in::before{border-color:var(--pri);background:var(--chip);transform:scale(1.1)}
+.tl-item.cur.in::before{border-color:var(--acc);background:var(--acc)}
+.tl-item.cur.in::after{content:"";position:absolute;left:-34px;top:26px;width:22px;height:22px;border-radius:50%;border:3px solid var(--acc);animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.2);opacity:0}}
+.job.cur{border-left:6px solid var(--acc)}
+.job:hover{border-color:var(--pri)}
+.job-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:6px 30px;align-items:start}
+.when{display:inline-block;font-size:.82rem;font-weight:700;color:var(--pri);background:var(--chip);padding:3px 12px;border-radius:999px;margin-bottom:10px}
+.job.cur .when{background:var(--acc);color:var(--on-acc)}
+.org{color:var(--muted);margin:4px 0 8px;font-size:.96rem}
+.job ul{margin:0 0 0 1.1em;font-size:.97rem}
+.job li{margin-bottom:5px}
+.job .meta{min-width:0}
+
+/* education */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.gpa{font:800 2.4rem/1 var(--hd);color:var(--pri);margin-top:14px;letter-spacing:-.02em}
+.gpa small{font:500 .86rem var(--bd);color:var(--muted);margin-left:8px;letter-spacing:0}
+
+/* skills */
+.chips{display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:12px 0 0}
+.chips li{background:var(--chip);padding:7px 16px;border-radius:999px;font-size:.95rem;cursor:pointer;user-select:none;transition:transform .2s var(--ease),background .2s,color .2s}
+.chips li:hover{transform:translateY(-3px);background:var(--pri);color:#fff}
+.chips li.pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{transform:scale(.85)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.skills h3{margin-top:22px}.skills h3:first-child{margin-top:0}
+
+/* certifications */
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;padding:0 22px;transition:border-color .25s,box-shadow .25s}
+details[open]{border-color:var(--pri);box-shadow:0 8px 22px rgba(0,0,0,.06)}
+summary{cursor:pointer;font:700 1.08rem var(--hd);padding:18px 0;list-style:none;display:flex;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary .n{margin-left:auto;font:700 .82rem var(--bd);background:var(--chip);color:var(--pri);border-radius:999px;padding:2px 11px}
+summary::after{content:"+";color:var(--pri);font-size:1.5rem;line-height:1;transition:transform .3s;width:1em;text-align:center}
+details[open] summary::after{transform:rotate(45deg)}
+details ul{overflow:hidden;margin:0;padding:0 0 18px 1.2em;color:var(--muted)}
+details li{margin:5px 0}
+details li i{font-style:normal;font-weight:700;font-size:.78rem;color:var(--on-acc);background:var(--acc);border-radius:999px;padding:2px 9px;margin-right:8px;white-space:nowrap}
+
+/* contact */
+.contact{position:relative;overflow:hidden;background:var(--pri);color:#fff;border:0;padding:clamp(26px,5vw,44px)}
+.contact::after{content:"";position:absolute;right:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:var(--acc);opacity:.28;animation:drift2 14s ease-in-out infinite alternate}
+.contact p{position:relative;max-width:58ch;margin-bottom:22px;font-size:1.1rem}
+.btns{position:relative;display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:700 .97rem var(--bd);padding:13px 22px;border-radius:999px;border:2px solid #fff;background:#fff;color:var(--on-btn);text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),background .2s,border-color .2s}
+.btn.o{background:transparent;color:#fff}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:var(--on-acc);transform:translateY(-3px)}
+#em{position:relative;margin-top:16px;font-weight:700;word-break:break-all;min-height:1.6em}
+footer{color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-bottom:30px}
+
+/* theme switcher */
+.themes{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;box-shadow:0 6px 22px rgba(0,0,0,.18)}
+.themes span{font-size:.8rem;font-weight:700;color:var(--muted);margin-right:2px}
+.themes button{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;transition:transform .2s}
+.themes button:hover{transform:scale(1.18)}
+.themes button[aria-pressed="true"]{outline:3px solid var(--pri);outline-offset:2px}
+.themes button[data-t="light"]{background:#fff}
+.themes button[data-t="maroon"]{background:#B8264F}
+.themes button[data-t="ocean"]{background:#0F6CA8}
+.themes button[data-t="forest"]{background:#2F7A4B}
+.themes button[data-t="dark"]{background:#0F141B}
+
+@media print{.themes,#bar,.blob,.ring{display:none}.js .rv{opacity:1;translate:none}}
+@media (max-width:760px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+ .ph-wrap{order:-1;width:210px;height:210px}.ph{width:196px;height:196px}
+ .facts{justify-content:center}
+ .role{margin-inline:auto}
+ .job-in{grid-template-columns:minmax(0,1fr)}
+ .tl{padding-left:30px}
+ .tl-item::before,.tl-item.cur.in::after{left:-30px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .js .rv{opacity:1;translate:none}
+}
+</style>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+
+<header class="hero" id="top">
+  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+  <div class="wrap">
+    <div>
+      <span class="status">Open to volunteering, internships and collaborations</span>
+      <h1><span class="shine">Md. Jasim Mia</span></h1>
+      <p class="role">BSS (Honours) in Public Administration at Begum Rokeya University, Rangpur.</p>
+      <div class="type" aria-live="off"><span id="tw">Community development</span><span class="caret" aria-hidden="true"></span></div>
+      <ul class="facts">
+        <li><b data-n="8">8</b><span>Volunteer and leadership roles</span></li>
+        <li><b data-n="4">4</b><span>Positions held right now</span></li>
+        <li><b data-n="20">20</b><span>Trainings and certifications</span></li>
+      </ul>
+    </div>
+    <div class="ph-wrap" id="pw">
+      <i class="ring" aria-hidden="true"></i>
+      <div class="ph"><span class="ini" aria-hidden="true">JM</span><img id="pic" src="photo.jpg" alt="Portrait of Md. Jasim Mia" onerror="this.remove()"></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36C200 80 420 0 720 34C1000 66 1220 6 1440 38V70H0Z"/></svg>
+</header>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#training">Certifications</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="about">
+    <h2 class="rv">About</h2>
+    <div class="card rv">
+      <p class="lead">I am a Public Administration (Honours) student at <strong>Begum Rokeya University</strong>, Rangpur, from Gaibandha. I work on community development, climate resilience and digital media, and I am open to volunteering, internships and collaborations.</p>
+      <ul class="focus">
+        <li class="rv">Community development<small>Grassroots work with rural families</small></li>
+        <li class="rv">Climate resilience<small>Youth-led climate action</small></li>
+        <li class="rv">Sustainable agriculture<small>Organic backyard farming</small></li>
+        <li class="rv">Graphic design<small>Illustrator, Canva, campaign visuals</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="rv">Community work &amp; experience</h2>
+    <ol class="tl" id="tl">
+      <li class="tl-head">Current roles</li>
+      <li class="tl-item cur rv"><article class="card job cur tilt"><div class="job-in"><div class="meta"><span class="when">Nov 2026 – Present</span><h3>Joint Organizing Secretary</h3><div class="org">Swapnasiri, <strong>Begum Rokeya University</strong></div></div><ul><li>Help plan and organize the club's events and activities, and coordinate members and volunteers.</li></ul></div></article></li>
+      <li class="tl-item cur rv"><article class="card job cur tilt"><div class="job-in"><div class="meta"><span class="when">Feb 2025 – Present</span><h3>IT Secretary</h3><div class="org">Green Voice, BRUR Team</div></div><ul><li>Assist in running digital campaigns on environmental protection and sustainability.</li><li>Coordinate online event registrations and support campus tree plantation drives.</li></ul></div></article></li>
+      <li class="tl-item cur rv"><article class="card job cur tilt"><div class="job-in"><div class="meta"><span class="when">Feb 2025 – Present</span><h3>IT Secretary</h3><div class="org">Bangladesh Youth Column Writers Forum (BYCWF)</div></div><ul><li>Help create posters and online content to support student welfare activities.</li></ul></div></article></li>
+      <li class="tl-item cur rv"><article class="card job cur tilt"><div class="job-in"><div class="meta"><span class="when">Dec 2025 – Present</span><h3>Member</h3><div class="org">Research Society, <strong>Begum Rokeya University</strong> (RSBRU)</div></div><ul><li>Learning research methods and academic research practice through the society's workshops and training.</li><li>Taking part in an ongoing research study on a social safety program.</li></ul></div></article></li>
+      <li class="tl-head">Previous roles</li>
+      <li class="tl-item rv"><article class="card job tilt"><div class="job-in"><div class="meta"><span class="when">Dec 2025 – Nov 2026</span><h3>IT &amp; Digital Media Volunteer</h3><div class="org">Swapnasiri, <strong>Begum Rokeya University</strong></div></div><ul><li>Helped manage the club's official social media pages and digital assets.</li><li>Created simple posters and online content that supported student welfare activities.</li></ul></div></article></li>
+      <li class="tl-item rv"><article class="card job tilt"><div class="job-in"><div class="meta"><span class="when">Dec 2025 – May 2026</span><h3>Graphic Design Intern</h3><div class="org">Youth School for Social Entrepreneurs (YSSE)</div></div><ul><li>Trained in graphic design, branding and content creation.</li><li>Practiced digital design tools by making graphics for social campaigns.</li></ul></div></article></li>
+      <li class="tl-item rv"><article class="card job tilt"><div class="job-in"><div class="meta"><span class="when">Nov – Dec 2025</span><h3>Member &amp; Volunteer</h3><div class="org">EcoVeg, Sordarpara, Rangpur</div></div><ul><li>Joined a grassroots initiative supporting rural families with organic backyard farming ideas.</li><li>Helped share basic information on nutrition and climate resilience.</li></ul></div></article></li>
+      <li class="tl-item rv"><article class="card job tilt"><div class="job-in"><div class="meta"><span class="when">Nov – Dec 2025</span><h3>Trainee</h3><div class="org">Bangladesh Youth Leadership Center (BYLC)</div></div><ul><li>Attended sessions on teamwork, communication and basic leadership.</li><li>Worked with group members to discuss and present solutions to local community issues.</li></ul></div></article></li>
+    </ol>
+  </section>
+
+  <section id="education">
+    <h2 class="rv">Education</h2>
+    <div class="edu">
+      <article class="card job cur tilt rv"><span class="when">2024 – Present</span><h3>BSS in Public Administration (Honours)</h3><div class="org"><strong>Begum Rokeya University</strong>, Rangpur (BRUR)</div></article>
+      <article class="card job tilt rv"><span class="when">2023</span><h3>Higher Secondary Certificate (HSC)</h3><div class="org">Shibram Alhaz Md. Hossain Smrity School and College, Gaibandha<br>Group: Science</div><div class="gpa"><span class="cnt" data-n="4.33" data-d="2">4.33</span><small>GPA / 5.00</small></div></article>
+      <article class="card job tilt rv"><span class="when">2021</span><h3>Secondary School Certificate (SSC)</h3><div class="org">Shibram Alhaz Md. Hossain Smrity School and College, Gaibandha<br>Group: Science</div><div class="gpa"><span class="cnt" data-n="4.89" data-d="2">4.89</span><small>GPA / 5.00</small></div></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="rv">Skills</h2>
+    <div class="card skills rv">
+      <h3>Design &amp; media</h3><ul class="chips"><li>Adobe Illustrator</li><li>Canva</li><li>Social media management</li></ul>
+      <h3>Office tools</h3><ul class="chips"><li>Microsoft Word</li><li>PowerPoint</li><li>Excel</li></ul>
+      <h3>Leadership &amp; management</h3><ul class="chips"><li>Teamwork &amp; collaboration</li><li>Event coordination</li><li>Volunteer work</li><li>Effective communication</li><li>Problem-solving</li><li>Adaptability</li></ul>
+    </div>
+  </section>
+
+  <section id="training">
+    <h2 class="rv">Certifications &amp; training</h2>
+    <details class="rv" open><summary>Leadership, social impact &amp; climate<span class="n">4</span></summary><ul><li>2026 Aspire Leaders Program</li><li>Building Bridges through Leadership Program</li><li>Youth-Led Climate Action</li><li>Safeguarding Practices: The Role of Organization and Staff</li></ul></details>
+    <details class="rv"><summary>Digital skills &amp; graphic design<span class="n">5</span></summary><ul><li>Graphics Design Course</li><li>Basic Graphics Design Course</li><li>Basic Literacy: Microsoft Word, Excel and PowerPoint</li><li>All-in-One Digital Literacy Program</li><li>Cyber Hygiene</li></ul></details>
+    <details class="rv"><summary>Data, tech &amp; business<span class="n">4</span></summary><ul><li>Understanding Data: Practical Foundations for Non-Tech Students</li><li>Essentials of MS Excel: Formulas and Functions</li><li>Foundations of Digital Entrepreneurship</li><li>Basics of Digital Marketing</li></ul></details>
+    <details class="rv"><summary>Research &amp; professional development<span class="n">5</span></summary><ul><li>Complete Research Training: From Zero to Publication</li><li><i>Participated</i>Proposal Prodigy: Unlock Your Research Potential</li><li><i>Participated</i>CV Writing and Formatting</li><li><i>Participated</i>Way to be Presentable and LinkedIn Professional</li><li><i>Participated</i>Where AI Stops and the Researcher Begins</li></ul></details>
+    <details class="rv"><summary>Club membership<span class="n">2</span></summary><ul><li>Certificate of Executive Membership, IT Secretary, Swapnasiri, 2026</li><li>Certificate of Membership, Swapnasiri, 2025–26</li></ul></details>
+  </section>
+
+  <section id="contact">
+    <h2 class="rv">Contact</h2>
+    <div class="card contact rv">
+      <p>If you run a community, climate or youth project and could use a volunteer who can also handle digital media and design, write to me. Email and LinkedIn are the quickest ways to reach me.</p>
+      <div class="btns">
+        <a class="btn" href="https://www.linkedin.com/in/md-jasim-mia" target="_blank" rel="noopener noreferrer">LinkedIn: md-jasim-mia</a>
+        <button class="btn o" type="button" id="cp">Copy email address</button>
+      </div>
+      <div id="em" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <footer><span>Md. Jasim Mia · Gaibandha, Bangladesh · © 2026</span><a href="#top">Back to top</a></footer>
+</main>
+
+<div class="themes" role="group" aria-label="Colour theme"><span>Theme</span>
+  <button type="button" data-t="light" aria-label="Light (white)" title="Light"></button>
+  <button type="button" data-t="maroon" aria-label="Maroon" title="Maroon"></button>
+  <button type="button" data-t="ocean" aria-label="Ocean blue" title="Ocean blue"></button>
+  <button type="button" data-t="forest" aria-label="Forest green" title="Forest green"></button>
+  <button type="button" data-t="dark" aria-label="Dark" title="Dark"></button>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement,
+      reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,
+      fine=window.matchMedia&&matchMedia("(hover:hover) and (pointer:fine)").matches,
+      $=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+  /* email copy */
+  var email=["mdjasimmia242","gmail.com"].join("@"),em=document.getElementById("em"),cp=document.getElementById("cp");
+  em.textContent=email;
+  cp.addEventListener("click",function(){
+    var done=function(){cp.textContent="Copied";setTimeout(function(){cp.textContent="Copy email address"},1800)};
+    try{navigator.clipboard.writeText(email).then(done,function(){})}catch(e){}
+  });
+
+  /* theme switcher */
+  var tb=$(".themes button");
+  function mark(){var cur=root.getAttribute("data-theme")||"light";tb.forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-t")===cur)})}
+  tb.forEach(function(x){x.addEventListener("click",function(){
+    var t=x.getAttribute("data-t");
+    root.classList.add("tx");setTimeout(function(){root.classList.remove("tx")},500);
+    root.setAttribute("data-theme",t);
+    try{localStorage.setItem("jm-theme",t)}catch(e){}
+    mark();
+  })});
+  mark();
+
+  /* typing line in the hero */
+  var tw=document.getElementById("tw");
+  if(tw&&!reduce){
+    var words=["Community development","Climate resilience","Graphic design","Public administration"],wi=0,ci=0,del=false;
+    tw.textContent="";
+    (function tick(){
+      var w=words[wi],d=del?35:70;
+      ci+=del?-1:1;tw.textContent=w.slice(0,ci);
+      if(!del&&ci===w.length){del=true;d=1500}
+      else if(del&&ci===0){del=false;wi=(wi+1)%words.length;d=350}
+      setTimeout(tick,d);
+    })();
+  }
+
+  /* count-up (hero numbers and GPA) */
+  function countUp(el){
+    var n=parseFloat(el.getAttribute("data-n")),dec=+(el.getAttribute("data-d")||0),t0=null;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1300,1),e=1-Math.pow(1-p,3);el.textContent=(n*e).toFixed(dec);if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step);
+  }
+  var counters=$(".facts b").concat($(".cnt"));
+  counters.forEach(function(c){c.textContent=(0).toFixed(+(c.getAttribute("data-d")||0))});
+
+  /* scroll reveal with stagger; also starts the counters */
+  var rvs=$(".rv");
+  rvs.forEach(function(el){
+    var sibs=$(".rv",el.parentNode).filter(function(x){return x.parentNode===el.parentNode});
+    el.style.setProperty("--d",Math.min(sibs.indexOf(el),5)*90+"ms");
+  });
+  function reveal(el){
+    el.classList.add("in");
+    $(".facts b,.cnt",el).forEach(function(c){if(!c._done){c._done=1;reduce?(c.textContent=(+c.getAttribute("data-n")).toFixed(+(c.getAttribute("data-d")||0))):countUp(c)}});
+  }
+  if("IntersectionObserver" in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){reveal(e.target);io.unobserve(e.target)}})},{rootMargin:"0px 0px -12% 0px",threshold:.05});
+    rvs.forEach(function(el){io.observe(el)});
+  }else{rvs.forEach(reveal)}
+  /* hero counters start right away */
+  $(".facts b").forEach(function(c){if(!c._done){c._done=1;reduce?(c.textContent=c.getAttribute("data-n")):setTimeout(function(){countUp(c)},500)}});
+
+  /* gentle 3D tilt on cards, mouse only */
+  if(fine&&!reduce){
+    $(".tilt").forEach(function(c){
+      c.addEventListener("pointermove",function(e){
+        var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+        c.style.transform="perspective(900px) rotateX("+(-y*3.5)+"deg) rotateY("+(x*3.5)+"deg) translateY(-3px)";
+        c.classList.add("on");
+      });
+      c.addEventListener("pointerleave",function(){c.style.transform="";c.classList.remove("on")});
+    });
+  }
+
+  /* hero: blobs and portrait follow the mouse a little */
+  var hero=document.getElementById("top"),pw=document.getElementById("pw"),bl=$(".blob");
+  if(fine&&!reduce){
+    hero.addEventListener("pointermove",function(e){
+      var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      pw.style.transform="translate("+(x*14)+"px,"+(y*14)+"px)";
+      bl.forEach(function(b,i){b.style.translate=(x*(30+i*15))+"px "+(y*(30+i*15))+"px"});
+    });
+  }
+
+  /* skill chips: pop on click */
+  $(".chips li").forEach(function(c){c.addEventListener("click",function(){c.classList.remove("pop");void c.offsetWidth;c.classList.add("pop")})});
+
+  /* certification accordions: smooth open and close */
+  $("details").forEach(function(d){
+    var s=d.querySelector("summary"),u=d.querySelector("ul"),busy=false;
+    s.addEventListener("click",function(e){
+      e.preventDefault();
+      if(reduce){d.open=!d.open;return}
+      if(busy)return;busy=true;
+      var h;
+      if(!d.open){d.open=true;h=u.offsetHeight;u.animate([{height:"0px",opacity:0},{height:h+"px",opacity:1}],{duration:300,easing:"ease"}).onfinish=function(){busy=false}}
+      else{h=u.offsetHeight;u.animate([{height:h+"px",opacity:1},{height:"0px",opacity:0}],{duration:250,easing:"ease"}).onfinish=function(){d.open=false;busy=false}}
+    });
+  });
+
+  /* scroll progress bar, timeline fill, hero parallax */
+  var bar=document.getElementById("bar"),tl=document.getElementById("tl");
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-innerHeight;
+    bar.style.transform="scaleX("+(h>0?Math.min(scrollY/h,1):0)+")";
+    if(tl){var r=tl.getBoundingClientRect(),p=(innerHeight*.65-r.top)/r.height;tl.style.setProperty("--p",Math.max(0,Math.min(1,p)))}
+  }
+  addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll);onScroll();
+
+  /* nav highlight */
+  var links=$(".nav a"),secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+  if("IntersectionObserver" in window){
+    var nio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-30% 0px -60% 0px"});
+    secs.forEach(function(s){if(s)nio.observe(s)});
+  }
+})();
+</script>
+</body>
+</html>
