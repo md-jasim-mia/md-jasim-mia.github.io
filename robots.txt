@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://md-jasim-mia.github.io/sitemap.xml
