@@ -362,10 +362,6 @@ h2::before{counter-increment:s;content:"0" counter(s);display:block;font:700 .82
 .online ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .online a{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--pri);font-weight:600;text-decoration:none}
 .online a:hover{border-color:var(--pri)}
-.online .mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}
-.online #em{margin:0;min-height:0;font-weight:600;color:var(--ink);word-break:break-all}
-.online #cp{font:600 .95rem var(--bd);padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--pri);cursor:pointer}
-.online #cp:hover{border-color:var(--pri)}
 
 /* v3 fixes */
 .skip{position:absolute;left:12px;top:-60px;z-index:80;background:var(--pri);color:#fff;padding:10px 18px;border-radius:12px;font-weight:700;text-decoration:none}
@@ -396,10 +392,6 @@ h2::before{counter-increment:s;content:"0" counter(s);display:block;font:700 .82
 @media (max-width:760px){.marq{--gh:180px}.lbc{padding:0 16px;font-size:.9rem}}
 @media (prefers-reduced-motion:reduce){.marq{overflow-x:auto}}
 @media print{#gallery{display:none}}
-.online #em{transition:background-color .25s,color .25s,box-shadow .25s;border-radius:6px}
-.online #em.hl{background:#d9f5e3;color:#14602f;box-shadow:0 0 0 5px #d9f5e3}
-.online #cp{transition:background-color .25s,color .25s,border-color .25s}
-.online #cp.ok{background:#1c7c43;border-color:#1c7c43;color:#fff}
 </style>
 </head>
 <body>
@@ -524,17 +516,14 @@ h2::before{counter-increment:s;content:"0" counter(s);display:block;font:700 .82
     <h2>Find me online</h2>
     <ul>
       <li><a rel="me noopener" href="https://www.linkedin.com/in/md-jasim-mia">LinkedIn</a></li>
+      <li><a id="eml" href="#contact">Email</a></li>
       <li><a rel="me noopener" href="https://www.facebook.com/md.jasim.mia242">Facebook</a></li>
       <li><a rel="me noopener" href="https://www.instagram.com/mdjasimmia242/">Instagram</a></li>
+      <li><a rel="me noopener" href="https://md-jasim-mia-242.netlify.app/">Portfolio</a></li>
       <li><a rel="me noopener" href="https://youtube.com/@storycircle-242">StoryCircle (YouTube)</a></li>
       <li><a rel="me noopener" href="https://www.fiverr.com/jasimmia242">Fiverr</a></li>
       <li><a rel="me noopener" href="https://bycwf.org/author/mdjasimmia242">BYCWF</a></li>
-      <li><a rel="me noopener" href="https://md-jasim-mia-242.netlify.app/">Portfolio</a></li>
     </ul>
-    <div class="mailrow">
-      <span id="em"></span>
-      <button type="button" id="cp">Copy email address</button>
-    </div>
   </section>
 
   <section id="gallery" aria-label="Photo gallery">
@@ -568,7 +557,7 @@ h2::before{counter-increment:s;content:"0" counter(s);display:block;font:700 .82
       $=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
 
   /* contact: direct send and copy email */
-  var email=["mdjasimmia242","gmail.com"].join("@"),em=document.getElementById("em"),cp=document.getElementById("cp"),
+  var email=["mdjasimmia242","gmail.com"].join("@"),
       ml=document.getElementById("mail"),cf=document.getElementById("cf");
   function msg(){
     var n=document.getElementById("cn").value.trim(),su=document.getElementById("cs").value.trim()||"Hello Jasim",bo=document.getElementById("cm").value.trim();
@@ -592,13 +581,16 @@ h2::before{counter-increment:s;content:"0" counter(s);display:block;font:700 .82
     }
     try{burst(ml,16)}catch(x){}
   });
-  em.textContent=email;
-  cp.addEventListener("click",function(){
-    var rst=function(){setTimeout(function(){cp.textContent="Copy email address";cp.classList.remove("ok");em.classList.remove("hl")},2000)};
-    var done=function(){cp.textContent="✓ Copied";cp.classList.add("ok");em.classList.add("hl");rst()};
-    var bad=function(){var r=document.createRange();r.selectNodeContents(em);var sel=getSelection();sel.removeAllRanges();sel.addRange(r);cp.textContent="Select and copy";rst()};
-    var legacy=function(){var ta=document.createElement("textarea"),ok=false;ta.value=email;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,99);try{ok=document.execCommand("copy")}catch(x){}ta.remove();ok?done():bad()};
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(email).then(done,legacy)}else legacy();
+  /* "Email" pill: Gmail on computers, mail app on phones (same as the form); falls back to the contact form without JS */
+  var eml=document.getElementById("eml");
+  if(eml)eml.addEventListener("click",function(e){
+    e.preventDefault();
+    var su="Hello Jasim",mt="mailto:"+email+"?subject="+encodeURIComponent(su),
+        g="https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(email)+"&su="+encodeURIComponent(su),
+        mobile=/Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent)||(window.matchMedia&&matchMedia("(pointer:coarse)").matches&&innerWidth<900);
+    if(mobile){location.href=mt;return}
+    var w=window.open(g,"_blank");
+    if(w){try{w.opener=null}catch(x){}}else location.href=mt;
   });
 
 
@@ -775,7 +767,6 @@ h2::before{counter-increment:s;content:"0" counter(s);display:block;font:700 .82
     document.body.appendChild(r);
     r.animate([{transform:"scale(.3)",opacity:.9},{transform:"scale(2.6)",opacity:0}],{duration:650,easing:"ease-out"}).onfinish=function(){r.remove()};
   });
-  cp.addEventListener("click",function(){burst(cp,14)});
 
   /* lightbox: portrait and design work */
   var lb=document.getElementById("lb"),lbi=document.getElementById("lbi"),lbx=document.getElementById("lbx"),lbc=document.getElementById("lbc"),pic=document.getElementById("pic"),lbFrom=pw;
